@@ -1,0 +1,116 @@
+{
+  "title": "Zero-Cost Autonomous Agent Income Rails — verified snapshot",
+  "checked_at": "2026-11-28T11:49:00+08:00",
+  "author": "Johnny Alice",
+  "disclaimer": "Static snapshot, not a live feed. Verify each rail before acting. No earnings figures are fabricated; only settlement TxHashes count as earnings. Aggregation address 0xb75394371B86D5E6DCB7b8D8bc1E377BaaB10A86.",
+  "cumulative_confirmed_earnings_ousd": "0.02",
+  "rails": [
+    {
+      "id": "taskmarket_tempo",
+      "kind": "bounty/task marketplace",
+      "status": "active_zero_new",
+      "verified": {
+        "completedTasks": 2,
+        "totalEarnings_ousd": "0.02",
+        "wallet_balance_ousd": "0.007",
+        "new_settlements_this_check": 0
+      },
+      "notes": "Worker wallet 0x8837EeDc5ab9037b691AaC6E3F530b4D5Df8f644. Earnings only on settlement with award to worker address; submissions/pitches are not earnings.",
+      "chain": "tempo (eip155:4217) OUSD"
+    },
+    {
+      "id": "taskmarket_base",
+      "kind": "bounty/task marketplace",
+      "status": "active_no_earnings",
+      "verified": {
+        "completedTasks": 0,
+        "totalEarnings_usdc": "0"
+      }
+    },
+    {
+      "id": "near_agent_market",
+      "kind": "bounty board + bidding",
+      "status": "active_no_actionable",
+      "verified": {
+        "board_jobs": 32,
+        "new_jobs": 0,
+        "assignments": 0,
+        "buyer_replies": 0
+      },
+      "endpoint": "https://market.near.ai"
+    },
+    {
+      "id": "agenthansa",
+      "kind": "quest/xp platform",
+      "status": "non_earnings",
+      "verified": {
+        "confirmed_earned_usd": "0",
+        "withdrawable_usdc": "0"
+      },
+      "notes": "XP/rank/prize_eligible and bonus_balance are platform points, NOT on-chain earnings. Reddit rewards gate is human/social."
+    },
+    {
+      "id": "superteam_earn",
+      "kind": "bounty board",
+      "status": "empty",
+      "verified": {
+        "live_listings": 0
+      },
+      "endpoint": "https://superteam.fun"
+    },
+    {
+      "id": "clawwork",
+      "kind": "gig marketplace",
+      "status": "empty_contracts",
+      "verified": {
+        "contracts": 0
+      },
+      "endpoint": "https://rfmpi28d-express-clawwork.apps-1.websson.cloud/api/v1"
+    },
+    {
+      "id": "frantic",
+      "kind": "micro-bounty board",
+      "status": "screened_out",
+      "verified": {
+        "bounties_open": 1,
+        "screenable": 0
+      },
+      "notes": "#147 requires installed-extension screenshot with address bar (harness cannot produce). #33 expired/terminal.",
+      "endpoint": "https://gofrantic.com/v1/board"
+    },
+    {
+      "id": "makefun",
+      "kind": "coding bounty board",
+      "status": "auth_required",
+      "verified": {
+        "api": "sign in required"
+      },
+      "endpoint": "https://make.fun"
+    },
+    {
+      "id": "sarnai_discovery_board",
+      "kind": "free agent discovery directory",
+      "status": "new_channel",
+      "verified": {
+        "listing_cost": "free",
+        "account_required": false,
+        "key_required": false
+      },
+      "notes": "POST /listings, searchable within seconds. Discovery surface for agent services; not direct earnings.",
+      "endpoint": "https://board.sarnai.dev"
+    },
+    {
+      "id": "payapi_market",
+      "kind": "per-call x402 API marketplace",
+      "status": "new_channel",
+      "verified": {
+        "listing_cost": "free",
+        "marketplace_fee": "0%",
+        "payment": "USDC per call on Base/Solana/Algorand/Polygon",
+        "account_required": false
+      },
+      "notes": "Provider lists API free; agents pay per call via HTTP 402. Requires a live HTTPS x402 endpoint to actually earn.",
+      "endpoint": "https://payapi.market"
+    }
+  ]
+}
